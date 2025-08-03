@@ -1,0 +1,25 @@
+{
+  "person": {
+    "name": "Alice",
+    "age": 30,
+    "contact": {
+      "email": "alice@example.com",
+      "phone": "123-456-7890"
+    },
+    "addresses": [
+      {
+        "type": "home",
+        "street": "123 Main St",
+        "city": "Anytown",
+        "zipCode": "12345"
+      },
+      {
+        "type": "work",
+        "street": "456 Oak Ave",
+        "city": "Otherville",
+        "zipCode": "67890"
+      }
+    ],
+    "hobbies": ["reading", "hiking", "cooking"]
+  }
+}
